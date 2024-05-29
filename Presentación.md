@@ -1,4 +1,0 @@
-Grupo BTC (BrokerTeamCoders)
-
-Integrantes:
--
