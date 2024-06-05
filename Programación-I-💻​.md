@@ -31,11 +31,11 @@ El objetivo del sistema es proporcionar una simulación de compra y venta de acc
 
 ## Nomenclatura 
 
-Clases : PascalCase
+**Clases :** PascalCase
 
-Atributos : snake_case
+**Atributos :** snake_case
 
-Métodos: camelCase 
+**Métodos:** camelCase 
 
 ## Comentarios
 
