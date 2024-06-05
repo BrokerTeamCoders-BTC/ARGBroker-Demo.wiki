@@ -5,11 +5,11 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 ## Diagrama:
 ![](https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
 
-**Entidades**
+## Cuadro por Entidades:
 
 | Entidad | Descripsión | Atributos |
 |---------|-------------|-----------|
-| Inversor | Almacena los datos correspondientes de cada usuario registrado. | * id_inversor<br> * id_tipo_documento<br> * documento<br> * mail<br> * nombre_apellido<br> * id_tipo_inversor<br> * perfil |
+| Inversor | Almacena los datos correspondientes de cada usuario registrado. | * id_inversor<br> * id_tipo_documento<br> * documento<br> * mail<br> * nombre_apellido<br> * id_tipo_inversor<br> * perfil | 
 | TipoDocumento | Registra el tipo de documento al que está asociado el inversor (DNI, CUIL, etc). | * id_tipo_documento<br> * nombre_tipo_documento<br> * formato |
 | TipoInversor | Registra el tipo de inversor que es el usuario, según la Personalidad Fiscal (Ejemplo: Física, Jurídica). | * id_tipo_inversor<br> * nombre_tipo_inversor |
 | Cuenta | Almacena los datos de cada cuenta asociada a cada usuario. | * numero_cuenta<br> * id_tipo_cuenta<br> * fecha_creacion<br> * id_inversor |
@@ -22,6 +22,11 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | Accion | Almacena los datos de cada acción disponible en el mercado. | * id_accion<br> * simbolo<br> * nombre_empresa |
 | PrecioXAccion | Almacena los precios de las acciones en el mercado a lo largo del tiempo. | * id_accion<br> * fecha_hora<br> * precio_actual_compra<br> * precio_actual_venta |
 | DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |
+
+## Cuadro por de relaciones:
+| Atributo | Clave | Relación |
+|----------|-------|----------|
+|
        
 
 ## Explicación por tablas:
