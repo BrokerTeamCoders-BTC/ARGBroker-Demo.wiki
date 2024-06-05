@@ -6,6 +6,7 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 https://drive.google.com/file/d/13DYibYS33xq9FHh5wz4zyJlHUtfHRsNn/view?usp=sharing
 (se pueden añadir comentarios sobre el PDF para una devolución)
 
+
 ## Explicación por tablas:
  
 * **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“Id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
