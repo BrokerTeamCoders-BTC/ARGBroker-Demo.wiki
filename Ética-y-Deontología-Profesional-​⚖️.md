@@ -2,7 +2,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
 revisada en la cursada:
 
 ***
-> 
+
 
 ### 1. Escribir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,Empleados) y si tendrán un contrato con qué cláusulas.
 
