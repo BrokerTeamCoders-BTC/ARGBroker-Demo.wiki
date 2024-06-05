@@ -16,16 +16,17 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | SaldoXCuenta | Tabla que registra el saldo que tiene y el tipo de moneda/s que utiliza la cuenta. | * numero_cuenta<br> * id_moneda<br> * saldo<br> * id_saldo |
 | TipoCuenta | Tabla utilizada para identificar el tipo de cuenta (Demo, NoDemo). | * id_tipo_cuenta<br> * tipo_cuenta |
 | Moneda | Registra el tipo de moneda que se esta utilizando para operar. | * id_moneda<br> * nombre |
-| Transaccion | Registra cada transacción realizada en las cuentas de los inversores. | * id_transaccion<br> * id_tipo_transaccion<br> * id_moneda<br> * fecha_hora<br> * cantidad_acciones<br> * id_accion<br> * id_comision<br> * monto_total<br> * numero_cuenta |
+| Transaccion | Registra cada transacción realizadas en las cuentas de los inversores. | * id_transaccion<br> * id_tipo_transaccion<br> * id_moneda<br> * fecha_hora<br> * cantidad_acciones<br> * id_accion<br> * id_comision<br> * monto_total<br> * numero_cuenta |
 | TipoTransaccion   | Define los diferentes tipos de transacciones que se pueden realizar. | * id_tipo_transaccion<br> * nombre |
 | Comision | Define las comisiones aplicables a las transacciones. | * id_comision<br> * nombre<br> * porcentaje_aplicable |
 | Accion | Almacena los datos de cada acción disponible en el mercado. | * id_accion<br> * simbolo<br> * nombre_empresa |
-| PrecioXAccion | Almacena los precios de las acciones en el mercado. | * id_accion<br> * fecha_hora<br> * precio_actual_compra<br> * precio_actual_venta |
-| DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |               
+| PrecioXAccion | Almacena los precios de las acciones en el mercado a lo largo del tiempo. | * id_accion<br> * fecha_hora<br> * precio_actual_compra<br> * precio_actual_venta |
+| DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |
+       
 
 ## Explicación por tablas:
  
-* **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
+* **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_perfil_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
 
 * **Tipo de Documento |** Tabla que registra el tipo de documento al que está asociado el inversor (Ejemplo: DNI, CUIL, etc). Está relacionada con la tabla **“Inversor”** a través de la clave foránea **_“id_tipo_documento”_** (la cual es clave primaria en **_“TipoDocumento”_**). Los demás atributos de esta tabla son **_“nombre_tipo_documento”_** y **_“formato”_**.
 
@@ -45,8 +46,8 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 
 * **Comision |** Tabla que registra los tipos y montos de comisión del broker. Está identificado mediante su clave primaria **_“id_comision”_**(que permite relacionar la tabla **Transaccion**, es clave foránea en ella) y sus demás atributos son **_“nombre”_** y **_“porcentaje_aplicable”_**.
 
-* **Accion |** Tabla que registra la información general por acción. Se identifica mediante su clave primaria **_“id_accion”_**(permite la relación con la tabla **Transaccion**, es clave primaria en ella) y sus demás atributos son **_“simbolo”_** y **_“nombre_empresa”_**.
+* **Accion |** Tabla que registra la información general por acción disponible. Se identifica mediante su clave primaria **_“id_accion”_**(permite la relación con la tabla **Transaccion**, es clave primaria en ella) y sus demás atributos son **_“simbolo”_** y **_“nombre_empresa”_**.
 
 * **PrecioXAcción |** Almacena el precio de cada acción a lo largo del tiempo. Se identifica mediante sus claves primarias **_“fecha_hora”_** y **_“id_accion”_**(que a su vez es clave foránea y la relaciona con la tabla **Accion**) y sus demás atributos son **_“precio_actual_compra”_** y **_“precio_actual_venta”_**.
 
-* **DetalleAccion |** Tabla que guarda los detalles de cada acción. Están identificadas mediante sus claves primarias **_“fecha”_** y **_“id_accion”_** (que a su vez es clave foránea y permite la relación con la tabla **Accion**) y sus demás atributos son **_“precio_apertura”_**, **_“cantidad_compra_diaria”_**, **_“cantidad_venta_diaria”_**, **_“minimo_diario”_**, **_“maximo_diario”_**, **_“variacion_diaria”_**, **_“ultimo_cierre”_**.
+* **DetalleAccion |** Tabla que guarda los detalles diarios de cada acción. Están identificadas mediante sus claves primarias **_“fecha”_** y **_“id_accion”_** (que a su vez es clave foránea y permite la relación con la tabla **Accion**) y sus demás atributos son **_“precio_apertura”_**, **_“cantidad_compra_diaria”_**, **_“cantidad_venta_diaria”_**, **_“minimo_diario”_**, **_“maximo_diario”_**, **_“variacion_diaria”_**, **_“ultimo_cierre”_**.
