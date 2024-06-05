@@ -24,10 +24,13 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |
 
 ## Cuadro de Claves y Relaciones:
-| Atributo | Clave | Relación | Descripción |
+| Atributo | Clave | Relación | Cardinalidad |
 |----------|-------|----------|-------------|
-| **id_inversor** | KP de la tabla **Inversor** | Es KF en la tabla **Cuenta** | Su relación es 1:N. Cada usuario puede tener asignada muchas cuentas, y cada cuenta le pertenece a un unico usuario. |
-| **id_tipo_documento** | KP de la tabla **TipoDocumento** | Es KF en la tabla **Inversor** | Su relación es 1:N. Ca tipo de documento le pertenece  a un unico usuario, y cada usuario puede tener su cuenta asociada a multiples tipos de documento, ya sea cuil, dni, pasaporte, etc |
+| **id_inversor** | PK de la tabla **Inversor** | Es FK en la tabla **Cuenta** | Su cardinalidad es 1:N. Cada usuario puede tener asignada muchas cuentas, y cada cuenta le pertenece a un unico usuario. |
+| **id_tipo_documento** | PK de la tabla **TipoDocumento** | Es FK en la tabla **Inversor** | Su cardinalidad es 1:N. Cada tipo de documento le pertenece  a un unico usuario, y cada usuario puede tener su cuenta asociada a multiples tipos de documento, ya sea cuil, dni, pasaporte, etc |
+| **id_tipo_inversor** | PK de la tabla **TipoInversor** | Es FK en la tabla **Inversor** | Su cardinalidad es 1:N. Cada tipo de inversor puede estar asociado a un unico usuario, y cada usuario puede tener varios tipo de inversor, según su cuenta. Ya sea un tipo de inversor particular, o una empresa, organización etc. |
+| **numero_cuenta** | PK de la tabla **Cuenta** | Es FK de la tabla
+
 
        
 
