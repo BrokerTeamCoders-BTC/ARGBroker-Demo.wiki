@@ -10,8 +10,11 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | Entidad | Descripsión | Atributos |
 |---------|-------------|-----------|
 | Inversor | Almacena los datos correspondientes de cada usuario registrado. | * id_inversor<br> * id_tipo_documento<br> * documento<br> * mail<br> * nombre_apellido<br> * id_tipo_inversor<br> * perfil |
-| TipoDocumento | Registra el tipo de documento al que está asociado el inversor (DNI, CUIL, etc) | * id_tipo_documento<br> * nombre_tipo_documento<br> * formato |
-| 
+| TipoDocumento | Registra el tipo de documento al que está asociado el inversor (DNI, CUIL, etc). | * id_tipo_documento<br> * nombre_tipo_documento<br> * formato |
+| TipoInversor | Registra el tipo de inversor que es el usuario, según la Personalidad Fiscal (Ejemplo: Física, Jurídica). | * id_tipo_inversor<br> * nombre_tipo_inversor |
+| Cuenta | Almacena los datos de cada cuenta asociada a cada usuario. | * numero_cuenta<br> * id_tipo_cuenta<br> * fecha_creacion<br> * id_inversor |
+| SaldoXCuenta | Tabla que registra el saldo que tiene y el tipo de moneda/s que utiliza la cuenta. | * numero_cuenta<br> * id_moneda<br> * saldo<br> * id_saldo |
+| TipoCuenta | Tabla utilizada para identificar el tipo de cuenta (Demo, NoDemo). | * id_tipo_cuenta<br> * tipo_cuenta |
 
 
 ## Explicación por tablas:
@@ -20,7 +23,7 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 
 * **Tipo de Documento |** Tabla que registra el tipo de documento al que está asociado el inversor (Ejemplo: DNI, CUIL, etc). Está relacionada con la tabla **“Inversor”** a través de la clave foránea **_“id_tipo_documento”_** (la cual es clave primaria en **_“TipoDocumento”_**). Los demás atributos de esta tabla son **_“nombre_tipo_documento”_** y **_“formato”_**.
 
-* **TipoInversor |** Tabla que registra el tipo de inversor que es el usuario, según la Personalidad Fiscal (Ejemplo: Física, Jurídica). Declarado en el atributo **_“nombre_tipo_inversor”_**. Se relaciona con la tabla **“Inversor”** por medio de la clave foránea **_“id_tipo_inversor”_** (clave primaria de **TipoInversor**).
+* **TipoInversor |** Tabla que registra el tipo de inversor que es el usuario, según la Personalidad Fiscal. Declarado en el atributo **_“nombre_tipo_inversor”_**. Se relaciona con la tabla **“Inversor”** por medio de la clave foránea **_“id_tipo_inversor”_** (clave primaria de **TipoInversor**).
 
 * **Cuenta |** Almacena los datos relacionados a la cuenta, la cual está identificada por medio de la clave primaria **_“numero_cuenta”_**(que también a su vez es clave foránea en la relación con **_“SaldoXCuenta”_** y con **_“Transaccion”_**). Cada cuenta está asociada a un único inversor por medio del atributo **_“id_inversor”_** , sus demás atributos son **_“fecha_creacion”_** y **_“id_tipo_cuenta”_** el cual es una clave foránea que la relaciona con **TipoCuenta**.
 
