@@ -80,36 +80,53 @@ Acción civil: La empresa puede reclamar una compensación económica por el da�
 En el caso de que un integrante divulgue datos de una base interna de la empresa, es fundamental actuar rápidamente para minimizar los daños y asegurar que se tomen acciones legales apropiadas. Antes de tomar cualquier tipo de acción es fundamental documentar de manera detallada qué datos fueron divulgados, determinar cuándo y cómo se realizó la divulgación y recolectar pruebas que demuestren la responsabilidad del integrante. Si se rigen por el Consejo de ciencias informáticas, presentar todas las pruebas recolectadas y realizar la denuncia.
 
 
-8. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el
-Código Penal Argentino.
+### 8. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la ### Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+
+
+***
+
 En la provincia de Córdoba la ley 7642, donde está regulada la actividad de todos los profesionales informáticos, establece un código de ética que debe respetarse por todos aquellos que estén inscriptos en el consejo. En el artículo 21 se establecen los deberes que tiene que tener el profesional para sus colegas. Al detectar irregularidades los demás deberían iniciar un procedimiento legal por uso indebido del código, basándose en las leyes provinciales y nacionales que protegen la propiedad intelectual y los derechos de autor. Esto puede incluir denuncias ante el CPCI y demandas por daños y perjuicios​​.
 A nivel nacional la Ley 11.723 de Propiedad Intelectual y el Código Penal Argentino proporcionan el marco legal para proteger los derechos de autor y sancionar a quienes los infrinjan. Los socios pueden presentar una denuncia penal ante el Ministerio Público Fiscal. Según el Código Penal Argentino, los delitos relacionados con la violación de los derechos de autor pueden ser sancionados con penas de prisión. Específicamente, el artículo 172 del Código Penal se refiere a las estafas y otras defraudaciones, y podría aplicarse si la reutilización del código ha causado un perjuicio económico significativo.
 
-9. Si otro integrante del grupo reutiliza el código para fines personales a nivel
-internacional, describir qué instrumento legal respalda a ARGBroker.
+### 9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda ### a ARGBroker.
+
+
+***
+
 Podrán respaldarse con la ley 25326 ya que es necesario solicitar la autorización de la Dirección Nacional de Protección de Datos Personales respecto de la utilización de normas corporativas vinculantes para sustentar transferencias internacionales de datos personales hacia países que no cuenten con legislación adecuada.
 
 
-10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué
-instrumento legal respalda a ARGBroker.
+### 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
+
+
+***
+
 A nivel nacional, la Ley de Protección de Datos Personales y el Código Penal Argentino ofrecen respaldo legal para tomar acciones contra la adulteración de datos. Esto incluye la posibilidad de denunciar el hecho a las autoridades y buscar la reparación de daños.
 
-11. Si los datos de la base de datos son adulterados de manera externa, a nivel
-internacional, describir qué instrumento legal respalda a ARGBroker.
+### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ### ARGBroker.
+
+
+***
+
 Varios tratados y convenciones internacionales proporcionan a la empresa un marco legal para la cooperación de la persecución de delitos informáticos. Entre los más importantes se cuenta el convenio de Budapest, tambien conocido como el convenio sobre ciberdelincuencia del Consejo de Europa, permite a ARGBroker solicitar asistencia legal de otros países signatarios para investigar y perseguir a los responsables de la adulteración de datos. 
 
 
 
-12. Cuando los programadores de ARGBroker incurren en una negligencia, a que
-instrumento legal se acude y quien.
-Se acudiría a la ley 26.388.
-Si el autor fuere el mismo depositario, sufrirá además inhabilitación especial por doble tiempo.
+### 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
+
+
+***
+
+Se acudiría a la ley 26.388. Si el autor fuere el mismo depositario, sufrirá además inhabilitación especial por doble tiempo.
 Si el hecho se cometiere por imprudencia o negligencia del depositario, éste será reprimido con multa de pesos setecientos cincuenta ($ 750) a pesos doce mil quinientos ($ 12.500).
 Si los programadores incurren en negligencia, se puede recurrir al Código Civil y Comercial de la Nación, en particular al artículo 1725 que regula la responsabilidad en caso de daños por productos o servicios defectuosos. En este caso, quien puede ser responsable legalmente son los desarrolladores o la empresa que la distribuye, dependiendo de las circunstancias específicas del caso. Se puede presentar una demanda civil para reclamar daños y perjuicios en caso de que la negligencia haya causado algún tipo de daño a los usuarios de la aplicación.
 
 
-13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos
-Personales.
+### 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales.
+
+
+***
+
 Deben pedir consentimiento a un individuo para tratar sus datos personales. Además, el consentimiento debe ser por escrito u otro medio similar y debe informarse previamente y en lenguaje claro.
 El nombre y los datos de contacto del responsable deben ser explicitados para que todo individuo pueda ejercer sus derechos.
 -Encriptar los datos personales de los usuarios, tanto en tránsito como en reposo, para garantizar su confidencialidad y evitar posibles accesos no autorizados.
@@ -118,8 +135,11 @@ El nombre y los datos de contacto del responsable deben ser explicitados para qu
 -Realizar auditorías de seguridad de forma regular para identificar posibles vulnerabilidades en la aplicación y corregirlas de forma proactiva.
 -Informar a los usuarios de cómo se utilizará su información personal, obteniendo su consentimiento explícito antes de recopilar, almacenar o procesar sus datos.
 
-14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se
-Debe actuar de manera ética ante el cliente y los colegas.
+### 14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los###  ### colegas.
+
+
+***
+
 ARGBroker debe colaborar en la transición, asegurando la continuidad del servicio y el traspaso ordenado de información, respetando la confidencialidad y los acuerdos contractuales, y actuando con profesionalismo y respeto hacia el nuevo proveedor y el cliente. 
 -Ser transparente con el cliente: Si un cliente decide cambiar de proveedor, es importante ser honesto con él respecto a los motivos que lo llevaron a tomar esa decisión. Explicar de manera clara y objetiva cuál fue la razón del cambio y cómo se va a proceder con la transición hacia el nuevo proveedor.
 -Respetar la confidencialidad: Es importante mantener la confidencialidad de la información del cliente, tanto durante la transición como después de que se haya cambiado de proveedor. No divulgar información confidencial a los colegas ni a ningún otro tercero sin el consentimiento del cliente.
