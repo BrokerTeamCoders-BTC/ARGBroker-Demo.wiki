@@ -132,6 +132,7 @@ Además, la ley de propiedad Intelectual también protege los derechos morales d
 En el caso de que Argenbroker  descubra que el código ha sido replicado sin autorización, puede tomar acciones legales.
 Acción penal: El artículo 71 establece una pena de prisión de un mes a seis años que sin autorización, reproduzcan, plagien, distribuyan o comuniquen públicamente una obra protegida por derechos de autor. 
 Acción civil: La empresa puede reclamar una compensación económica por el daño causado a la empresa y solicitar una orden judicial para cesar la replicación y distribución del código. 
+ 
 
 **7.Si un integrante del grupo divulga los datos de la base de datos interna, describir**
 **como legalmente deberían actuar los demás.**
