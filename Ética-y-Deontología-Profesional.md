@@ -1,10 +1,10 @@
 Basándose en los requerimientos funcionales del proyecto y aplicando la legislación
 revisada en la cursada:
 
-## 1. escribir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,Empleados) y si tendrán un contrato con qué cláusulas.## 
+### 1. escribir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,Empleados) y si tendrán un contrato con qué cláusulas.
 
 
-***
+
 
 
 Nombre de la empresa BTC S.A- Es una empresa dedicada al desarrollo de software brindando soluciones a PYMES y empresas de gran escala. Está conformada por 8 socios donde cada uno cumple roles dentro de la empresa. 
