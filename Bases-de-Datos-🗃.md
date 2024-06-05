@@ -32,7 +32,8 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | **numero_cuenta** | PK de la tabla **Cuenta** | Es FK de las tablas **SaldoXCuenta** y **Transacción** | Sus cardinalidades son 1:N. Cada cuenta puede tener multiples saldos, y el saldo le pertenece a una unica cuenta. Cada cuenta puede realizar muchas transacciones, cada transacción esta realizada por una unica cuenta. |
 | **id_tipo_cuenta** | PK de la tabla **TipoCuenta** | Es FK de la tabla **Cuenta** | Su cardinalidad es 1:N. Cada cuenta tiene un unico tipo de cuenta, el tipo de cuenta pueden tenerlo multiples cuentas. |
 | **id_saldo** | PK de la tabla **SaldoXCuenta** |  |  | 
-| **id_moneda** | PK de la tabla **Moneda** | Es FK de la tabla **SaldoXCuenta** | Su cardinalidad es 1:N. 
+| **id_moneda** | PK de la tabla **Moneda** | Es FK de las tablas **SaldoXCuenta** y **Transaccion** | Su cardinalidad es 1:N. Cada moneda le puede pertenecer a muchos saldos por cuenta, cada saldo por cuenta tiene una unica moneda para operar. Cada moneda esta relacionada con muchas transacciónes, cada transacción tiene una unica moneda registrada. |
+| **id_transaccion**
 
 
        
