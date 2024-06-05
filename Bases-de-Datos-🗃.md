@@ -1,6 +1,6 @@
 # **Base de Datos** 🗂
 
-Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC)
+Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC).
 
 ## Diagrama:
 https://drive.google.com/file/d/13DYibYS33xq9FHh5wz4zyJlHUtfHRsNn/view?usp=sharing
