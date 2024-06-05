@@ -3,8 +3,7 @@
 Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC).
 
 ## Diagrama:
-https://drive.google.com/file/d/13DYibYS33xq9FHh5wz4zyJlHUtfHRsNn/view?usp=sharing
-(se pueden añadir comentarios sobre el PDF para una devolución)
+(https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
 
 
 ## Explicación por tablas:
