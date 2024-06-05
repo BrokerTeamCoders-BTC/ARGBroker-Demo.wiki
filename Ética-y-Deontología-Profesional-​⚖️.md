@@ -28,11 +28,10 @@ Resolución de Conflictos: Mecanismos para la resolución de disputas, que puede
 Rescisión del Contrato: Condiciones bajo las cuales el contrato puede ser terminado por cualquiera de las partes, incluyendo las consecuencias de la rescisión y las obligaciones de cada parte en caso de terminación anticipada.
 Cláusulas Adicionales: Cualquier otra cláusula relevante para el contexto específico del desarrollo de software, como el cumplimiento de estándares de calidad, metodologías de desarrollo a utilizar (por ejemplo, Agile, Scrum), y cualquier otra condición particular acordada entre las partes.
 
-### 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
-
-
 ***
 
+
+### 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
 Cada uno de los profesionales de Ciencias Informáticas que deseen ejercer en la provincia de Córdoba deben matricularse. La matrícula es otorgada por el Consejo profesional de ciencias informáticas de la provincia de Córdoba (CPCIPC), donde la ley N° 7642 exige los siguientes requisitos: 
 Personas que posean títulos en carreras de Ciencias Informáticas que expidan las Universidades Argentinas.
@@ -41,12 +40,10 @@ Personas que posean títulos oficiales reconocidos a nivel nacional o provincial
 Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el último año a otro Consejo Profesional en Ciencias Informáticas del país, siempre que cumplan con las condiciones exigidas en el Artículo 3, Incisos 1 al 4 de esta Ley.
 Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y por única vez, que acrediten fehacientemente en el artículo siguiente.
 
-
-### 3. Describir qué requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente
-
-
 ***
 
+
+### 3. Describir qué requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente
 
 -Cumplir con la Ley de Protección de Datos Personales (Ley 25.326) que establece que toda la información personal recopilada debe ser utilizada de manera legítima y solo para los fines para los cuales fue recopilada.
 -Garantizar la confidencialidad de los datos personales de los usuarios, implementando medidas de seguridad adecuadas para proteger la información almacenada en las bases de datos.
@@ -55,31 +52,28 @@ Personas no graduadas en las profesiones a que se refiere el Artículo 1, como e
 -Implementar políticas de privacidad y protección de datos que sean transparentes y accesibles para los usuarios, informando de manera clara y concisa sobre cómo se recopila, almacena y utiliza la información personal.
 En resumen, el código programado y las bases de datos deben cumplir con la legislación vigente en Argentina en materia de protección de datos personales, privacidad y seguridad de la información para garantizar el respeto de los derechos de los usuarios y evitar posibles sanciones por incumplimiento de la normativa.
 
-### 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
-
-
 ***
 
+
+### 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
 
 -Registrar nuestro programa en el depósito en la [Dirección Nacional de Derecho de Auto](http://www.jus.gob.ar/tramites-y-servicios/derecho-de-autor/obras-publicadas/software.aspx#descripcion)r.Se puede registrar como Software o Página Web.
 -Al registrar el software en la Dirección Nacional de Derecho de Autor, se obtiene una prueba fehaciente de autoría otorgada por el Estado. El registro es declarativo. Esto significa que no atribuye los derechos de autor a la persona -que ya los adquirió en forma automática con la creación de la obra-, sino que da fe que se realizó un depósito de obra con determinadas características y determinados autores.
 -Debe entregarse un CD o DVD que contenga el software a registrar. El mismo debe contener los archivos de código de fuente, ejecutables y frameworks necesarios para poder correr el programa.
 -Puede protegerse a través de la figura de la "marca". En este sentido, puede registrarse el nombre del software, el logo y los colores utilizados.
 
-### 5. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
-
-
 ***
 
+
+### 5. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 
 Si un integrante del grupo no se encuentra matriculado, el consejo de informática de la provincia de Córdoba puede penar con multas entre 10 (Diez) y 500 (Quinientas) veces el valor del derecho a la inscripción de la misma. 
 Además, en el ámbito laboral, no estar matriculado como programador puede limitar las oportunidades de empleo y desarrollo profesional en el sector. Es importante cumplir con todos los requisitos legales y éticos para ejercer una profesión de forma responsable y legal en todo momento.
 
-### 6. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker.
-
-
 ***
 
+
+### 6. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker.
 
 La Ley de Propiedad Intelectual argentina protege el código de programación replicado como una obra protegida por derechos de autor. Esto significa que el código de programación está protegido por la ley y su replicación sin autorización seria violar los derechos de autor.
 Si una persona o empresa replica un código de programación sin autorización, el titular de los derechos de autor de ese código puede tomar medidas legales para proteger su obra. Esto puede incluir enviar una carta de cesación y desistimiento para detener la replicación del código, así como demandar por daños y perjuicios por la violación de los derechos de autor.
