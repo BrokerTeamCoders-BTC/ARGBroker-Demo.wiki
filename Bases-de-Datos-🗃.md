@@ -3,7 +3,7 @@
 Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC).
 
 ## Diagrama:
-![](https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
+![](https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/ac91606d41303df2afd0e00de3a305fc59629671/MediaDB/Diagrama%20ER_ProyectoIntegrador%20(1).png)
 
 ## Cuadro de Entidades y Atributos:
 
