@@ -128,8 +128,11 @@ ARGBroker debe colaborar en la transición, asegurando la continuidad del servic
 -Aprender de la situación: Reflexionar sobre las razones que llevaron al cliente a cambiar de proveedor y buscar maneras de mejorar el servicio para evitar situaciones similares en el futuro. Utilizar la experiencia como una oportunidad para crecer y mejorar en nuestro trabajo.
 
 
-15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que
-La legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente.
+### 15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que La legislación recurrió el mismo y como ARGBroker ### puede respaldarse jurídicamente.
+
+
+***
+
 El usuario que denuncia a Argbroker recurrió a la ley 25326 de protección de datos personales, que es la principal normativa del país que regula el tratamiento de datos personales. Esta ley protege a los individuos en relación de cómo se utilizan sus datos personales y establece obligaciones para quienes los utilizan. 
 El usuario puede presentar una denuncia ante la Agencia de acceso a la información, que es la autoridad encargada de supervisar el cumplimiento de la ley 25326. 
 ArgBroker debe asegurarse de que la empresa cumple con las disposiciones de la ley 25326, como por ejemplo verificar que se haya obtenido con el consentimiento informado por los usuarios. Además asegurarse que la base de datos de la empresa esté registrada en el registro nacional de base de datos y tener las medidas de seguridad adecuadas para proteger los datos personales de acuerdo con los establecido en el artículo 9 de la ley. 
