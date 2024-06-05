@@ -1,0 +1,34 @@
+# **Base de Datos** 🗂
+
+Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC)
+
+## Diagrama:
+https://drive.google.com/file/d/13DYibYS33xq9FHh5wz4zyJlHUtfHRsNn/view?usp=sharing
+(se pueden añadir comentarios sobre el PDF para una devolución)
+
+## Explicación por tablas:
+ 
+* **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“Id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
+
+* **Tipo de Documento |** Tabla que registra el tipo de documento al que está asociado el inversor (Ejemplo: DNI, CUIL, etc). Está relacionada con la tabla **“Inversor”** a través de la clave foránea **_“id_tipo_documento”_** (la cual es clave primaria en **_“TipoDocumento”_**). Los demás atributos de esta tabla son **_“nombre_tipo_documento”_** y **_“formato”_**.
+
+* **TipoInversor |** Tabla que registra el tipo de inversor que es el usuario, según la Personalidad Fiscal (Ejemplo: Física, Jurídica). Declarado en el atributo **_“nombre_tipo_inversor”_**. Se relaciona con la tabla **“Inversor”** por medio de la clave foránea **_“id_tipo_inversor”_** (clave primaria de **TipoInversor**).
+
+* **Cuenta |** Almacena los datos relacionados a la cuenta, la cual está identificada por medio de la clave primaria **_“numero_cuenta”_**(que también a su vez es clave foránea en la relación con **_“SaldoXCuenta”_** y con **_“Transaccion”_**). Cada cuenta está asociada a un único inversor por medio del atributo **_“id_inversor”_** , sus demás atributos son **_“fecha_creacion”_** y **_“id_tipo_cuenta”_** el cual es una clave foránea que la relaciona con **TipoCuenta**.
+
+* **TipoCuenta |** Tabla utilizada para identificar el tipo de cuenta (Demo, NoDemo). Se identifica por su clave primaria **_“id_tipo_cuenta”_**, con la cual se relaciona la tabla “Cuenta” (al ser clave foránea en esta). Su otro atributo es **_“tipo_cuenta”_**.
+
+* **SaldoXCuenta |**  Tabla que registra el saldo que tiene y el tipo de moneda/s que utiliza la cuenta. Está identificado por medio de la clave primaria **_“id_saldo”_**. Sus demás atributos son **_“saldo”_**, **_“id_moneda”_**(clave foránea con la que se relaciona con la tabla **Moneda**) y **_“numero_cuenta”_**(Clave foránea que la relaciona con la tabla **Cuenta**) en donde una cuenta puede tener muchos saldos, pero cada saldo pertenece a una única cuenta (N:1). 
+
+* **Transaccion |** Tabla que documenta la información de las transacciones realizadas por el usuario. Está identificada por medio de la clave primaria  **_“id_transaccion”_**. Sus demás atributos son **_“id_tipo_transaccion”_**(clave foránea que la relaciona con **TipoTransaccion**), **_“id_moneda”_**(clave foránea que la relaciona con la tabla **Moneda**), **_“fecha_hora”_**, **_“cantidad_acciones”_**, **_“id_acciones”_**(clave foránea que la relaciona con **Acciones**), **_“id_ comisión”_**(clave foránea que la relaciona con la tabla **Comisión**), **_“monto total”_** y **_“numero_cuenta”_**(clave foránea que la relación a con la tabla **Cuenta**)
+* Moneda | Tabla que registra los tipos de moneda con los que se puede operar. Se identifica por medio de su clave primaria **_“id_moneda”_**(permite relacionar la tabla **Transaccion** y **SaldoXCuenta**, es clave foránea en ellas) y su otro atributo es **_“nombre”_**. 
+
+* **TipoTransaccion |** Tabla que registra el tipo de transacción que el usuario realiza (Compra, Venta, etc). Se identifica por medio de su clave primaria **“id_tipo_transaccion”**(permite relacionar la tabla **Transaccion**, es clave foránea en ella) y su otro atributo es **_“nombre”_**.
+
+* **Comision |** Tabla que registra los tipos y montos de comisión del broker. Está identificado mediante su clave primaria **_“id_comision”_**(que permite relacionar la tabla **Transaccion**, es clave foránea en ella) y sus demás atributos son **_“nombre”_** y **_“porcentaje_aplicable”_**.
+
+* **Accion |** Tabla que registra la información general por acción. Se identifica mediante su clave primaria **_“id_accion”_**(permite la relación con la tabla **Transaccion**, es clave primaria en ella) y sus demás atributos son **_“simbolo”_** y **_“nombre_empresa”_**.
+
+* **PrecioXAcción |** Almacena el precio de cada acción a lo largo del tiempo. Se identifica mediante sus claves primarias **_“fecha_hora”_** y **_“id_accion”_**(que a su vez es clave foránea y la relaciona con la tabla **Accion**) y sus demás atributos son **_“precio_actual_compra”_** y **_“precio_actual_venta”_**.
+
+* **DetalleAccion |** Tabla que guarda los detalles de cada acción. Están identificadas mediante sus claves primarias **_“fecha”_** y **_“id_accion”_** (que a su vez es clave foránea y permite la relación con la tabla **Accion**) y sus demás atributos son **_“precio_apertura”_**, **_“cantidad_compra_diaria”_**, **_“cantidad_venta_diaria”_**, **_“minimo_diario”_**, **_“maximo_diario”_**, **_“variacion_diaria”_**, **_“ultimo_cierre”_**.
