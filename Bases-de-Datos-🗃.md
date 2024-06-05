@@ -5,7 +5,7 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 ## Diagrama:
 ![](https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
 
-## Cuadro por Entidades:
+## Cuadro de Entidades y Atributos:
 
 | Entidad | Descripsión | Atributos |
 |---------|-------------|-----------|
@@ -23,10 +23,12 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | PrecioXAccion | Almacena los precios de las acciones en el mercado a lo largo del tiempo. | * id_accion<br> * fecha_hora<br> * precio_actual_compra<br> * precio_actual_venta |
 | DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |
 
-## Cuadro por de relaciones:
-| Atributo | Clave | Relación |
-|----------|-------|----------|
-|
+## Cuadro de Claves y Relaciones:
+| Atributo | Clave | Relación | Descripción |
+|----------|-------|----------|-------------|
+| **id_inversor** | KP de la tabla **Inversor** | Es KF en la tabla **Cuenta** | Su relación es 1:N. Cada usuario puede tener asignada muchas cuentas, y cada cuenta le pertenece a un unico usuario. |
+| **id_tipo_documento** | KP de la tabla **TipoDocumento** | Es KF en la tabla **Inversor** | Su relación es 1:N. Ca tipo de documento le pertenece  a un unico usuario, y cada usuario puede tener su cuenta asociada a multiples tipos de documento, ya sea cuil, dni, pasaporte, etc |
+
        
 
 ## Explicación por tablas:
