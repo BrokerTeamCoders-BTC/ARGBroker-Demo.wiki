@@ -40,7 +40,7 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 
 * **Transaccion |** Tabla que documenta la información de las transacciones realizadas por el usuario. Está identificada por medio de la clave primaria  **_“id_transaccion”_**. Sus demás atributos son **_“id_tipo_transaccion”_**(clave foránea que la relaciona con **TipoTransaccion**), **_“id_moneda”_**(clave foránea que la relaciona con la tabla **Moneda**), **_“fecha_hora”_**, **_“cantidad_acciones”_**, **_“id_acciones”_**(clave foránea que la relaciona con **Acciones**), **_“id_ comisión”_**(clave foránea que la relaciona con la tabla **Comisión**), **_“monto total”_** y **_“numero_cuenta”_**(clave foránea que la relación a con la tabla **Cuenta**)
 
-* **Moneda | Tabla que registra el tipo de moneda que se esta utilizando para operar. Se identifica por medio de su clave primaria **_“id_moneda”_**(permite relacionar la tabla **Transaccion** y **SaldoXCuenta**, es clave foránea en ellas) y su otro atributo es **_“nombre”_**. 
+* **Moneda | ** Tabla que registra el tipo de moneda que se esta utilizando para operar. Se identifica por medio de su clave primaria **_“id_moneda”_**(permite relacionar la tabla **Transaccion** y **SaldoXCuenta**, es clave foránea en ellas) y su otro atributo es **_“nombre”_**. 
 
 * **TipoTransaccion |** Tabla que registra el tipo de transacción que el usuario realiza (Compra, Venta, etc). Se identifica por medio de su clave primaria **“id_tipo_transaccion”**(permite relacionar la tabla **Transaccion**, es clave foránea en ella) y su otro atributo es **_“nombre”_**.
 
