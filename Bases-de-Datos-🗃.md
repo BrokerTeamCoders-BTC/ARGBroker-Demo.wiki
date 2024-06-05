@@ -29,7 +29,10 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | **id_inversor** | PK de la tabla **Inversor** | Es FK en la tabla **Cuenta** | Su cardinalidad es 1:N. Cada usuario puede tener asignada muchas cuentas, y cada cuenta le pertenece a un unico usuario. |
 | **id_tipo_documento** | PK de la tabla **TipoDocumento** | Es FK en la tabla **Inversor** | Su cardinalidad es 1:N. Cada tipo de documento le pertenece  a un unico usuario, y cada usuario puede tener su cuenta asociada a multiples tipos de documento, ya sea cuil, dni, pasaporte, etc |
 | **id_tipo_inversor** | PK de la tabla **TipoInversor** | Es FK en la tabla **Inversor** | Su cardinalidad es 1:N. Cada tipo de inversor puede estar asociado a un unico usuario, y cada usuario puede tener varios tipo de inversor, según su cuenta. Ya sea un tipo de inversor particular, o una empresa, organización etc. |
-| **numero_cuenta** | PK de la tabla **Cuenta** | Es FK de la tabla
+| **numero_cuenta** | PK de la tabla **Cuenta** | Es FK de las tablas **SaldoXCuenta** y **Transacción** | Sus cardinalidades son 1:N. Cada cuenta puede tener multiples saldos, y el saldo le pertenece a una unica cuenta. Cada cuenta puede realizar muchas transacciones, cada transacción esta realizada por una unica cuenta. |
+| **id_tipo_cuenta** | PK de la tabla **TipoCuenta** | Es FK de la tabla **Cuenta** | Su cardinalidad es 1:N. Cada cuenta tiene un unico tipo de cuenta, el tipo de cuenta pueden tenerlo multiples cuentas. |
+| **id_saldo** | PK de la tabla **SaldoXCuenta** |  |  | 
+| **id_moneda** | PK de la tabla **Moneda** | Es FK de la tabla **SaldoXCuenta** | Su cardinalidad es 1:N. 
 
 
        
