@@ -53,7 +53,7 @@ En resumen, el código programado y las bases de datos deben cumplir con la legi
 
 ### 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
 
--Registrar nuestro programa en el depósito en la [Dirección Nacional de Derecho de Auto](http://www.jus.gob.ar/tramites-y-servicios/derecho-de-autor/obras-publicadas/software.aspx#descripcion)r.Se puede registrar como Software o Página Web.
+-Registrar nuestro programa en el depósito en la Dirección Nacional de Derecho de Autor. Se puede registrar como Software o Página Web.
 -Al registrar el software en la Dirección Nacional de Derecho de Autor, se obtiene una prueba fehaciente de autoría otorgada por el Estado. El registro es declarativo. Esto significa que no atribuye los derechos de autor a la persona -que ya los adquirió en forma automática con la creación de la obra-, sino que da fe que se realizó un depósito de obra con determinadas características y determinados autores.
 -Debe entregarse un CD o DVD que contenga el software a registrar. El mismo debe contener los archivos de código de fuente, ejecutables y frameworks necesarios para poder correr el programa.
 -Puede protegerse a través de la figura de la "marca". En este sentido, puede registrarse el nombre del software, el logo y los colores utilizados.
