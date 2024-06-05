@@ -3,12 +3,20 @@
 Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la carrera _"Desarrollo de Software"_ en el _Instituto Superior Politécnico Córdoba_ (ISPC).
 
 ## Diagrama:
-(https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
+![](https://github.com/BrokerTeamCoders-BTC/ARGBroker-Demo/blob/914c6a253b39fcb2862182c652aa646f1501bdc1/MediaDB/Diagrama%20ER_%20Proyecto%20Integrador.png)
+
+**Entidades**
+
+| Entidad | Descripsión | Atributos |
+|---------|-------------|-----------|
+| Inversor | Almacena los datos correspondientes de cada usuario registrado. | * id_inversor<br> * id_tipo_documento<br> * documento<br> * mail<br> * nombre_apellido<br> * id_tipo_inversor<br> * perfil |
+| TipoDocumento | Registra el tipo de documento al que está asociado el inversor (DNI, CUIL, etc) | * id_tipo_documento<br> * nombre_tipo_documento<br> * formato |
+| 
 
 
 ## Explicación por tablas:
  
-* **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“Id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
+* **Inversor |** Almacena los datos de los usuarios. En donde cada usuario tiene un identificador único (**_“id_inversor”_**), el cuál es clave primaria de la tabla, y a su vez es clave foránea por la cual se relaciona con la tabla **Cuenta**: Los demás atributos son **_“documento”_**, **_“mail”_**, **_“nombre_apellido”_**, **_“id_tipo_documento”_**(relaciona la tabla **“TipoDocumento”**), **_“id_tipo_inversor”_**(relaciona la tabla **TipoInversor**)
 
 * **Tipo de Documento |** Tabla que registra el tipo de documento al que está asociado el inversor (Ejemplo: DNI, CUIL, etc). Está relacionada con la tabla **“Inversor”** a través de la clave foránea **_“id_tipo_documento”_** (la cual es clave primaria en **_“TipoDocumento”_**). Los demás atributos de esta tabla son **_“nombre_tipo_documento”_** y **_“formato”_**.
 
