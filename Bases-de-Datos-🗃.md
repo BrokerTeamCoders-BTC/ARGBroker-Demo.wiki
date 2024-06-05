@@ -15,7 +15,13 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 | Cuenta | Almacena los datos de cada cuenta asociada a cada usuario. | * numero_cuenta<br> * id_tipo_cuenta<br> * fecha_creacion<br> * id_inversor |
 | SaldoXCuenta | Tabla que registra el saldo que tiene y el tipo de moneda/s que utiliza la cuenta. | * numero_cuenta<br> * id_moneda<br> * saldo<br> * id_saldo |
 | TipoCuenta | Tabla utilizada para identificar el tipo de cuenta (Demo, NoDemo). | * id_tipo_cuenta<br> * tipo_cuenta |
-
+| Moneda | Registra el tipo de moneda que se esta utilizando para operar. | * id_moneda<br> * nombre |
+| Transaccion | Registra cada transacción realizada en las cuentas de los inversores. | * id_transaccion<br> * id_tipo_transaccion<br> * id_moneda<br> * fecha_hora<br> * cantidad_acciones<br> * id_accion<br> * id_comision<br> * monto_total<br> * numero_cuenta |
+| TipoTransaccion   | Define los diferentes tipos de transacciones que se pueden realizar. | * id_tipo_transaccion<br> * nombre |
+| Comision | Define las comisiones aplicables a las transacciones. | * id_comision<br> * nombre<br> * porcentaje_aplicable |
+| Accion | Almacena los datos de cada acción disponible en el mercado. | * id_accion<br> * simbolo<br> * nombre_empresa |
+| PrecioXAccion | Almacena los precios de las acciones en el mercado. | * id_accion<br> * fecha_hora<br> * precio_actual_compra<br> * precio_actual_venta |
+| DetalleAccion | Almacena el detalle diario de las acciones. | * id_accion<br> * fecha<br> * precio_apertura<br> * cantidad_compra_diaria<br> * cantidad_venta_diaria<br> * minimo_diario<br> * maximo_diario<br> * variacion_diaria<br> * ultimo_cierre |               
 
 ## Explicación por tablas:
  
@@ -32,7 +38,8 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 * **SaldoXCuenta |**  Tabla que registra el saldo que tiene y el tipo de moneda/s que utiliza la cuenta. Está identificado por medio de la clave primaria **_“id_saldo”_**. Sus demás atributos son **_“saldo”_**, **_“id_moneda”_**(clave foránea con la que se relaciona con la tabla **Moneda**) y **_“numero_cuenta”_**(Clave foránea que la relaciona con la tabla **Cuenta**) en donde una cuenta puede tener muchos saldos, pero cada saldo pertenece a una única cuenta (N:1). 
 
 * **Transaccion |** Tabla que documenta la información de las transacciones realizadas por el usuario. Está identificada por medio de la clave primaria  **_“id_transaccion”_**. Sus demás atributos son **_“id_tipo_transaccion”_**(clave foránea que la relaciona con **TipoTransaccion**), **_“id_moneda”_**(clave foránea que la relaciona con la tabla **Moneda**), **_“fecha_hora”_**, **_“cantidad_acciones”_**, **_“id_acciones”_**(clave foránea que la relaciona con **Acciones**), **_“id_ comisión”_**(clave foránea que la relaciona con la tabla **Comisión**), **_“monto total”_** y **_“numero_cuenta”_**(clave foránea que la relación a con la tabla **Cuenta**)
-* Moneda | Tabla que registra los tipos de moneda con los que se puede operar. Se identifica por medio de su clave primaria **_“id_moneda”_**(permite relacionar la tabla **Transaccion** y **SaldoXCuenta**, es clave foránea en ellas) y su otro atributo es **_“nombre”_**. 
+
+* Moneda | Tabla que registra el tipo de moneda que se esta utilizando para operar. Se identifica por medio de su clave primaria **_“id_moneda”_**(permite relacionar la tabla **Transaccion** y **SaldoXCuenta**, es clave foránea en ellas) y su otro atributo es **_“nombre”_**. 
 
 * **TipoTransaccion |** Tabla que registra el tipo de transacción que el usuario realiza (Compra, Venta, etc). Se identifica por medio de su clave primaria **“id_tipo_transaccion”**(permite relacionar la tabla **Transaccion**, es clave foránea en ella) y su otro atributo es **_“nombre”_**.
 
