@@ -4,7 +4,7 @@ revisada en la cursada:
 ***
 
 
-### 1. escribir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,Empleados) y si tendrán un contrato con qué cláusulas.
+### 1. Escribir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO,Empleados) y si tendrán un contrato con qué cláusulas.
 
 Nombre de la empresa BTC S.A- Es una empresa dedicada al desarrollo de software brindando soluciones a PYMES y empresas de gran escala. Está conformada por 8 socios donde cada uno cumple roles dentro de la empresa. 
 Con respecto a la estructura organizativa, contamos con: Presidente, Rodrigo Chavez, Vicepresidente Matias Leon Bordon , Directores ejecutivos: Julieta Cabrera, Ezequiel Escalante y Denise Carnero y directores de Departamento: Alejandro Corvalán , Mariano Casarino , Lautaro Barrera .
@@ -81,7 +81,7 @@ Acción civil: La empresa puede reclamar una compensación económica por el da�
 ***
 
 
-### 7.Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
+### 7. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
 
 En el caso de que un integrante divulgue datos de una base interna de la empresa, es fundamental actuar rápidamente para minimizar los daños y asegurar que se tomen acciones legales apropiadas. Antes de tomar cualquier tipo de acción es fundamental documentar de manera detallada qué datos fueron divulgados, determinar cuándo y cómo se realizó la divulgación y recolectar pruebas que demuestren la responsabilidad del integrante. Si se rigen por el Consejo de ciencias informáticas, presentar todas las pruebas recolectadas y realizar la denuncia.
 
