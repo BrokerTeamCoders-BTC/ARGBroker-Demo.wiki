@@ -7,7 +7,7 @@ Diagrama de la Base de Datos del proyecto (**ARGBroker Demo**) solicitado por la
 
 ## Cuadro de Entidades y Atributos:
 
-| Entidad | Descripsión | Atributos |
+| Entidad | Descripción | Atributos |
 |---------|-------------|-----------|
 | Inversor | Almacena los datos correspondientes de cada usuario registrado. | * id_inversor<br> * id_tipo_documento<br> * documento<br> * mail<br> * nombre_apellido<br> * id_tipo_inversor<br> * perfil | 
 | TipoDocumento | Registra el tipo de documento al que está asociado el inversor (DNI, CUIL, etc). | * id_tipo_documento<br> * nombre_tipo_documento<br> * formato |
