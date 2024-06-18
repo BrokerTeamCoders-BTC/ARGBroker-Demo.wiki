@@ -8,7 +8,7 @@ revisada en la cursada:
 
 Nombre de la empresa BTC S.A- Es una empresa dedicada al desarrollo de software brindando soluciones a PYMES y empresas de gran escala. Está conformada por 8 socios donde cada uno cumple roles dentro de la empresa. 
 Con respecto a la estructura organizativa, contamos con: Presidente, Rodrigo Chavez, Vicepresidente Matias Leon Bordon , Directores ejecutivos: Julieta Cabrera, Ezequiel Escalante y Denise Carnero y directores de Departamento: Alejandro Corvalán , Mariano Casarino , Lautaro Barrera .
-En la asamblea general de accionistas se nombró a Rodrigo (Apellido) como CEO , siendo éste el encargado de la gestión diaria de la Empresa. Tiene a cargo la toma de decisiones operativas y asegura que la empresa siga la estrategia establecida por el consejo. 
+En la asamblea general de accionistas se nombró a Rodrigo Chavez como CEO , siendo éste el encargado de la gestión diaria de la Empresa. Tiene a cargo la toma de decisiones operativas y asegura que la empresa siga la estrategia establecida por el consejo. 
 Al momento de la constitución de la Sociedad anónima, los directores ejecutivos tomaron la decisión de elaborar las cláusulas contractuales, donde estas se encuentran alineadas con los objetivos y la estrategia de la empresa. 
 Identificación de las partes: Nombre y detalles de las partes involucradas en el contrato, incluyendo la S.A. y el cliente o socio comercial.
 Objeto del Contrato: Descripción detallada del servicio a prestar, en este caso, el desarrollo de software, incluyendo especificaciones técnicas y funcionales del software a desarrollar.
